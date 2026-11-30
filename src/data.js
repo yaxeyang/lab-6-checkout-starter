@@ -18,6 +18,7 @@ export function formatKip(n) {
 export const DELIVERY_FEE = 20000;
 
 export const provinces = [
+  "---ແຂວງ---",
   "ນະຄອນຫຼວງວຽງຈັນ",
   "ຫຼວງພະບາງ",
   "ສະຫວັນນະເຂດ",

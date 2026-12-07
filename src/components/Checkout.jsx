@@ -42,7 +42,7 @@ function validate(data) {
   if (!data.agree) {
     newErrors.agree = "ກະລຸນາຍອມຮັບຂໍ້ຕົກລົງກ່ອນຢືນຢັນ";
   }
-  if (data.province === "---ແຂວງ---") {
+  if (!data.province || data.province === "---ແຂວງ---") {
     newErrors.province = "ກະລຸນາເລືອກແຂວງ";
   }
 
@@ -145,7 +145,6 @@ function Checkout({ cart, total, onBack, onPlaceOrder }) {
               name="province"
               value={formData.province}
               onChange={handleChange}
-              
             >
               {provinces.map((value) => (
                 <option value={value} key={value}>
@@ -153,6 +152,7 @@ function Checkout({ cart, total, onBack, onPlaceOrder }) {
                 </option>
               ))}
             </select>
+            {errors.province && <span className="error">{errors.province}</span>}
           </div>
 
           <fieldset>

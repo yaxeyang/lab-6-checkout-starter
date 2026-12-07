@@ -89,9 +89,10 @@ function OrderSummary({ order, onBackToShop }) {
         <dt>ວິທີຊຳລະ</dt>
         <dd>{order.customer.payment === "ສົດ" ? "ສົດ" : "ໂດຍການເຄື່ອງຈັກ"}</dd>
 
-        <dt>ໝາຍເຫດ</dt>
+        
         {order.customer.note && (
           <>
+          <dt>ໝາຍເຫດ</dt>
             <dt>ໝາຍເຫດ</dt>
             <dd>{order.customer.note}</dd>
           </>
